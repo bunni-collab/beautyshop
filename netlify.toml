@@ -1,0 +1,30 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+# NOTE: This app uses a Node.js + Express + SQLite backend (`server.ts`).
+# Deploying only the static `dist/` folder to Netlify without the Express server
+# will cause `/api/*` requests to return `index.html` instead of JSON.
+# For full-stack hosting, run `npm run build && npm start` on a Node.js host
+# (e.g., Render, Railway, Fly.io, Cloud Run, or VPS).
+
+[[redirects]]
+  from = "/api/*"
+  to = "/api/:splat"
+  status = 404
+
+[[redirects]]
+  from = "/admin/*"
+  to = "/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"

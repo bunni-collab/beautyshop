@@ -1,0 +1,11 @@
+<?php
+// Copy this file to config/database.php OR run install.php in your browser.
+// Replace the placeholders below with your InfinityFree MySQL details from VistaPanel.
+return [
+    'host' => 'sqlXXX.infinityfree.com',
+    'port' => 3306,
+    'dbname' => 'if0_XXXXXXXX_oriflame',
+    'username' => 'if0_XXXXXXXX',
+    'password' => 'YOUR_MYSQL_PASSWORD_HERE',
+    'charset' => 'utf8mb4',
+];

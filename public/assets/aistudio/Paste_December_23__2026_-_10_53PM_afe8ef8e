@@ -1,0 +1,1529 @@
+You are an expert full-stack web developer, professional UI/UX
+designer and backend engineer.
+
+Build a complete, professional, luxurious, responsive and fully
+functional e-commerce website for selling ORIFLAME beauty,
+skincare, makeup, fragrance and personal care products in Pakistan.
+
+I need a complete working website with a real backend, working
+admin panel, authentication, database, product image uploads,
+customer checkout and order management.
+
+Do not create only a frontend demonstration or static template.
+
+Build the complete application and generate all required files.
+
+=========================================================
+1. STRICT TECHNOLOGY REQUIREMENTS
+=========================================================
+
+Use the following technologies:
+
+- HTML5
+- CSS3
+- Pure Vanilla JavaScript
+- Supabase PostgreSQL Database
+- Supabase Authentication
+- Supabase Storage
+- Netlify Functions using JavaScript
+- Resend for email notifications
+
+STRICTLY DO NOT USE:
+
+- React
+- Next.js
+- TypeScript
+- JSX
+- TSX
+- Vue.js
+- Angular
+- Tailwind CSS
+- Vite
+- Firebase
+- Any frontend framework
+
+The frontend must work without a compilation or build process.
+
+Keep HTML, CSS and JavaScript in separate, properly organized
+files.
+
+The project must be easily editable in Visual Studio Code.
+
+Provide a complete index.html file.
+
+Allow frontend preview through VS Code Live Server.
+
+Use Netlify Dev for testing the complete application with
+backend functions.
+
+The complete website must be ready for Netlify deployment.
+
+Generate a downloadable ZIP project containing all source
+code, database files and setup instructions.
+
+=========================================================
+2. WEBSITE BRANDING AND DESIGN
+=========================================================
+
+Website Name: ORIFLAME
+
+Tagline: Beauty by Sweden
+
+Target Audience: Pakistani beauty and skincare customers.
+
+Default Currency: Pakistani Rupees (PKR / Rs.)
+
+Create a premium, luxurious, elegant and feminine beauty
+shopping experience.
+
+COLOR PALETTE:
+
+- Pure White: #FFFFFF
+- Soft Baby Pink: #FCE4EC
+- Luxury Rose Gold: #B76E79
+- Champagne Gold: #D4AF37
+- Soft Cream: #FFF8F2
+- Deep Emerald Green: #014D40
+- Dark Charcoal: #222222
+
+DESIGN REQUIREMENTS:
+
+- Premium luxury cosmetics website.
+- Elegant modern typography.
+- Beautiful full-width hero banners.
+- Smooth glowing pink and rose gold lighting.
+- Animated gradient backgrounds.
+- Shiny animated product cards.
+- Professional glassmorphism effects.
+- Smooth scrolling.
+- Gold border animations.
+- Floating beauty product animations.
+- Beautiful hover effects.
+- Animated shopping cart.
+- Premium buttons.
+- Rounded corners.
+- Soft shadows.
+- Smooth page transitions.
+- Skeleton loading animations.
+- Professional loading screen.
+- Elegant notification popups.
+- High-quality beauty product photography.
+- Fully responsive mobile and desktop layout.
+- Accessible keyboard navigation.
+- Respect reduced-motion preferences.
+
+Use an elegant combination of Playfair Display and Poppins
+or similar professional fonts.
+
+Avoid excessive animations that reduce performance.
+
+Use authorized ORIFLAME assets when available.
+
+If the store is operated by an independent seller, clearly
+identify it as an independent seller and avoid falsely
+claiming to be the official corporate website.
+
+=========================================================
+3. WEBSITE HEADER AND NAVIGATION
+=========================================================
+
+Create a beautiful sticky navigation bar containing:
+
+- ORIFLAME Logo
+- Home
+- Shop
+- Categories
+- Skincare
+- Makeup
+- Fragrances
+- New Arrivals
+- Best Sellers
+- Special Offers
+- About Us
+- Contact Us
+- Search Icon
+- Wishlist Icon
+- Shopping Cart Icon
+- Customer Account Icon
+- Mobile Hamburger Menu
+
+Add a professional category mega menu.
+
+Display a dynamic shopping cart item counter.
+
+Create a responsive mobile bottom navigation bar:
+
+- Home
+- Categories
+- Search
+- Wishlist
+- Cart
+- Account
+
+Do not display admin controls or admin dashboard links
+to regular customers.
+
+=========================================================
+4. HOMEPAGE
+=========================================================
+
+Create an attractive homepage containing:
+
+1. Announcement bar.
+2. Premium animated hero slider.
+3. Shop Now button.
+4. Explore Collection button.
+5. Featured categories.
+6. Best selling products.
+7. New arrivals.
+8. Trending products.
+9. Featured skincare collection.
+10. Makeup collection.
+11. Luxury fragrances.
+12. Hair care collection.
+13. Special discount offers.
+14. Flash sale countdown timer.
+15. Gift sets.
+16. Customer testimonials.
+17. Customer reviews.
+18. Why Choose Us section.
+19. Frequently Asked Questions.
+20. Newsletter subscription.
+21. Instagram-style image gallery.
+22. Professional footer.
+
+Create at least four editable hero banners.
+
+The hero section should include elegant beauty products,
+luxury lighting, smooth animations and professional text.
+
+All banners, promotional text and featured products must
+be manageable through the admin dashboard.
+
+Do not hardcode promotional content permanently.
+
+Only display genuine customer reviews on the live store.
+
+=========================================================
+5. PRODUCT CATEGORIES
+=========================================================
+
+Create the following categories:
+
+1. Skincare
+2. Makeup
+3. Fragrances
+4. Hair Care
+5. Bath & Body
+6. Personal Care
+7. Wellness
+8. Men's Collection
+9. Accessories
+10. Gift Sets
+11. Special Offers
+12. New Arrivals
+
+Create appropriate subcategories including:
+
+SKINCARE:
+- Face Wash
+- Cleansers
+- Toners
+- Serums
+- Moisturizers
+- Sunscreens
+- Night Creams
+- Eye Creams
+- Face Masks
+
+MAKEUP:
+- Lipsticks
+- Foundations
+- Concealers
+- Mascara
+- Eyeliners
+- Blush
+- Compact Powder
+- Nail Polish
+
+FRAGRANCES:
+- Women's Perfumes
+- Men's Perfumes
+- Body Sprays
+- Deodorants
+
+HAIR CARE:
+- Shampoo
+- Conditioner
+- Hair Oil
+- Hair Masks
+- Hair Serum
+
+Every category must have:
+
+- Category name.
+- Category image.
+- Category description.
+- Product listing.
+- Active or inactive status.
+- Editable display order.
+
+Admin must be able to create, edit, hide and delete
+categories and subcategories.
+
+=========================================================
+6. PRODUCT DISPLAY
+=========================================================
+
+Create at least 30 editable sample beauty products.
+
+Use appropriate licensed images or replaceable placeholder
+images where genuine product assets are unavailable.
+
+Sample products must be clearly identified in the setup
+documentation and removable before launch.
+
+Do not invent verified product claims, reviews or official
+catalogue information.
+
+Each product must include:
+
+- Product name.
+- Unique product code / SKU.
+- Main product image.
+- Multiple gallery images.
+- Original price.
+- Discounted price.
+- Automatic discount percentage.
+- Category.
+- Subcategory.
+- Short description.
+- Detailed description.
+- Product benefits.
+- Ingredients.
+- How to use.
+- Product size.
+- Available colors and shades.
+- Stock quantity.
+- Product variations.
+- Customer ratings.
+- Customer reviews.
+- Availability status.
+- Featured status.
+- Best seller status.
+- New arrival status.
+
+PRODUCT CARD DESIGN:
+
+- Beautiful product photography.
+- Smooth image zoom on hover.
+- Shiny animated border.
+- Product name.
+- Original price.
+- Discounted price.
+- Discount percentage badge.
+- Rating stars.
+- Wishlist heart icon.
+- Quick View button.
+- Add to Cart button.
+- Order Now button.
+- Out of Stock indicator.
+
+All product cards must be responsive and fully functional.
+
+=========================================================
+7. PRODUCT DETAILS PAGE
+=========================================================
+
+Create a professional product details page containing:
+
+- Large product image.
+- Multiple image gallery.
+- Image zoom.
+- Swipe functionality on mobile.
+- Product name.
+- Product code.
+- Original price.
+- Discounted price.
+- Available stock.
+- Shade selector.
+- Size selector.
+- Quantity selector.
+- Add to Cart button.
+- Buy Now button.
+- Order on WhatsApp button.
+- Add to Wishlist button.
+- Product description.
+- Benefits.
+- Ingredients.
+- Usage instructions.
+- Delivery information.
+- Return information.
+- Customer reviews.
+- Related products.
+- Recently viewed products.
+- Social sharing buttons.
+
+The Buy Now button must open checkout with the selected
+product and quantity.
+
+The WhatsApp button must automatically generate a message
+containing the product name, product code, quantity,
+selected variation, price and product link.
+
+=========================================================
+8. SEARCH AND FILTER SYSTEM
+=========================================================
+
+Implement a fully working live search system.
+
+Customers must be able to search using:
+
+- Product name.
+- Product code.
+- Category.
+- Product keywords.
+
+Provide live product suggestions with product images
+and prices.
+
+FILTER OPTIONS:
+
+- Category.
+- Subcategory.
+- Minimum price.
+- Maximum price.
+- Availability.
+- Discount.
+- Customer rating.
+- Product size.
+- Best sellers.
+- New arrivals.
+
+SORTING OPTIONS:
+
+- Price Low to High.
+- Price High to Low.
+- Latest Products.
+- Most Popular.
+- Highest Rated.
+- Biggest Discount.
+
+Include working pagination or Load More functionality.
+
+Create a professional empty search result screen.
+
+=========================================================
+9. SHOPPING CART
+=========================================================
+
+Build a fully functional shopping cart.
+
+Features:
+
+- Add products.
+- Remove products.
+- Increase quantity.
+- Decrease quantity.
+- Product images.
+- Selected shades.
+- Selected sizes.
+- Automatic price calculation.
+- Subtotal.
+- Discount calculation.
+- Delivery charges.
+- Coupon code.
+- Grand total.
+- Clear cart.
+- Continue shopping.
+- Proceed to checkout.
+
+Add an animated slide-out shopping cart.
+
+Save guest cart items using localStorage so refreshing
+the website does not remove the cart.
+
+Validate all prices, product availability, stock,
+discounts and delivery charges on the backend before
+creating an order.
+
+Never trust customer-submitted prices.
+
+=========================================================
+10. CUSTOMER CHECKOUT
+=========================================================
+
+Create a beautiful and simple checkout page.
+
+Customers must be able to order without creating an account.
+
+CHECKOUT FORM:
+
+- Full Name.
+- Mobile Number.
+- WhatsApp Number.
+- Email Address (Optional).
+- Province.
+- City.
+- Complete Delivery Address.
+- Nearest Landmark.
+- Postal Code (Optional).
+- Product Quantity.
+- Additional Order Notes.
+
+Support Pakistani phone number formats.
+
+PAYMENT METHODS:
+
+1. Cash on Delivery.
+2. Easypaisa.
+3. JazzCash.
+4. Bank Transfer.
+
+Admin must be able to configure payment account names,
+account numbers and payment instructions.
+
+For manual payments:
+
+- Display payment instructions.
+- Allow transaction ID entry.
+- Allow payment screenshot upload.
+- Store screenshots privately.
+- Set payment status to Pending Verification.
+- Allow admin to approve or reject payment.
+
+Do not automatically mark manual payments as paid.
+
+CHECKOUT FEATURES:
+
+- Complete order summary.
+- Product images.
+- Product quantities.
+- Delivery charges.
+- Discount amount.
+- Final payable amount.
+- Working Place Order button.
+- Form validation.
+- Duplicate order prevention.
+- Unique order number.
+- Order confirmation page.
+- Printable invoice.
+- Secure order tracking.
+
+After successful checkout:
+
+- Save the order to Supabase.
+- Display it immediately in the admin panel.
+- Update inventory safely.
+- Clear purchased cart items.
+- Display order confirmation.
+- Send configured email notifications.
+
+=========================================================
+11. CUSTOMER ACCOUNT SYSTEM
+=========================================================
+
+Create optional customer authentication using Supabase.
+
+Customers must be able to:
+
+- Register.
+- Login.
+- Logout.
+- Reset password.
+- Edit profile.
+- Save addresses.
+- View order history.
+- View order details.
+- Track orders.
+- Manage wishlist.
+- Submit genuine product reviews.
+
+Customers must only access their own personal information,
+orders and saved addresses.
+
+Customer accounts must never receive administrator
+permissions automatically.
+
+=========================================================
+12. ADMIN LOGIN — HIGHEST PRIORITY
+=========================================================
+
+THIS IS THE MOST IMPORTANT REQUIREMENT.
+
+Create a completely separate and fully functional admin
+login system.
+
+ADMIN LOGIN URL:
+
+/admin
+
+REQUESTED ADMIN USERNAME:
+
+jiaadmin
+
+REQUESTED INITIAL TEMPORARY PASSWORD:
+
+jiaadmin
+
+The website owner wants an administrator account prepared
+automatically through the backend setup process.
+
+Do not require the website owner to manually create users,
+roles or authentication records inside the Supabase dashboard.
+
+Provide a one-time administrator provisioning script that
+creates the initial administrator account securely.
+
+Use the following private environment variables:
+
+ADMIN_USERNAME
+ADMIN_EMAIL
+ADMIN_INITIAL_PASSWORD
+
+Configure the requested username as jiaadmin.
+
+Use the requested temporary password only through private
+initial setup configuration.
+
+Never include the actual password in public source code,
+public HTML, frontend JavaScript, GitHub, README files,
+public configuration files or downloadable example secrets.
+
+Use a private owner email for Supabase Authentication
+and password recovery.
+
+If the requested temporary password does not satisfy the
+configured authentication security requirements, provide
+a secure temporary password setup method and explain it.
+
+Do not weaken Supabase security settings.
+
+Require the administrator to choose a new strong password
+on the first successful login before accessing customer
+data or administrative operations.
+
+The provisioning script must run only once and must never
+overwrite an existing administrator password during future
+deployments.
+
+ADMIN LOGIN FORM:
+
+- ORIFLAME Logo.
+- Premium luxury pink and rose gold design.
+- Username field.
+- Password field.
+- Show / Hide Password.
+- Remember Me.
+- Login button.
+- Forgot Password.
+- Loading animation.
+- Incorrect credentials message.
+
+LOGIN FUNCTIONALITY:
+
+- Login using username and password.
+- No Google Login.
+- No Google OAuth.
+- No social login dependency.
+- No public administrator registration.
+- No fake authentication.
+- No hardcoded browser-side password checks.
+- No localStorage-based admin authorization.
+- No login bypass.
+- No permanent demo authentication.
+
+Use Supabase Authentication with secure server-side
+administrator role verification.
+
+Implement secure username-to-email resolution through
+a protected server-side login function.
+
+Successful authentication must redirect the admin to:
+
+/admin/dashboard.html
+
+After completing the mandatory first password change,
+the administrator must have full dashboard access.
+
+Invalid credentials must display a proper error message.
+
+Protect every admin page and administrative backend operation.
+
+If someone manually enters the dashboard URL without
+authentication, redirect them to the login page and deny
+all protected data requests.
+
+Maintain valid login sessions after page refresh.
+
+Implement:
+
+- Secure authentication sessions.
+- Session expiration.
+- Secure logout.
+- Password reset.
+- Change password.
+- Login rate limiting.
+- Server-side authorization.
+- Administrative activity logs.
+
+Only authorized administrators can access admin features.
+
+=========================================================
+13. ADMIN DASHBOARD DESIGN
+=========================================================
+
+Create a modern, premium and fully responsive admin panel.
+
+Use the same white, pink, rose gold and emerald color theme.
+
+Add a beautiful collapsible sidebar and top navigation.
+
+ADMIN SIDEBAR:
+
+- Dashboard
+- All Products
+- Add Product
+- Categories
+- Subcategories
+- Orders
+- Customers
+- Inventory
+- Coupons
+- Reviews
+- Home Banners
+- Flash Sales
+- Payment Settings
+- Delivery Settings
+- Website Settings
+- Reports
+- Notifications
+- Admin Profile
+- Change Password
+- Logout
+
+DASHBOARD STATISTICS:
+
+- Total Products.
+- Total Categories.
+- Total Orders.
+- Today's Orders.
+- Pending Orders.
+- Confirmed Orders.
+- Processing Orders.
+- Shipped Orders.
+- Delivered Orders.
+- Cancelled Orders.
+- Total Customers.
+- Total Revenue.
+- Today's Revenue.
+- Monthly Revenue.
+- Low Stock Products.
+- Out of Stock Products.
+
+DASHBOARD CHARTS:
+
+- Daily sales.
+- Weekly sales.
+- Monthly revenue.
+- Order status distribution.
+- Best selling products.
+- Recent orders.
+
+All statistics and charts must use real database data.
+
+Never display fake dashboard statistics.
+
+=========================================================
+14. ADMIN PRODUCT MANAGEMENT
+=========================================================
+
+The administrator must have complete product control.
+
+Admin must be able to:
+
+- Add new products.
+- Edit existing products.
+- Delete products when safe.
+- Archive products linked to existing orders.
+- Duplicate products.
+- Upload images from mobile or computer.
+- Upload multiple product pictures.
+- Preview images before uploading.
+- Remove images.
+- Replace images.
+- Set a main product image.
+- Change product names.
+- Change product codes.
+- Update original prices.
+- Update discounted prices.
+- Update descriptions.
+- Update benefits.
+- Update ingredients.
+- Update usage instructions.
+- Manage product sizes.
+- Manage shades and variations.
+- Update inventory.
+- Assign categories.
+- Mark products as featured.
+- Mark products as best sellers.
+- Mark products as new arrivals.
+- Hide or publish products.
+- Search products.
+- Filter products.
+- Export products to CSV.
+
+Store product images in Supabase Storage.
+
+Support JPG, JPEG, PNG and WebP uploads with proper
+file validation and configurable size limits.
+
+When an admin adds, edits or removes a product, the public
+website must reflect the updated data automatically.
+
+Products added through one device must be visible on all
+other devices through the shared database.
+
+Admin must never need to edit website source code to
+manage products.
+
+=========================================================
+15. ADMIN ORDER MANAGEMENT
+=========================================================
+
+Every customer order must automatically appear in the
+admin dashboard.
+
+Display the following order information:
+
+- Order ID.
+- Order date and time.
+- Customer name.
+- Mobile number.
+- WhatsApp number.
+- Email address.
+- Province.
+- City.
+- Complete delivery address.
+- Nearest landmark.
+- Customer notes.
+- Ordered products.
+- Product images.
+- Selected shades.
+- Product quantities.
+- Individual prices.
+- Delivery charges.
+- Discount amount.
+- Final total.
+- Payment method.
+- Payment status.
+- Transaction ID.
+- Payment screenshot.
+- Order status.
+- Tracking number.
+
+ADMIN ORDER ACTIONS:
+
+- View complete order details.
+- Confirm orders.
+- Update order status.
+- Verify payments.
+- Reject payments.
+- Cancel orders.
+- Manage returns.
+- Archive orders.
+- Add internal notes.
+- Add courier information.
+- Add tracking numbers.
+- Print invoices.
+- Download invoices.
+- Export orders to CSV.
+- Contact customers through WhatsApp.
+- Search by order ID, name or phone number.
+- Filter orders by date and status.
+
+ORDER STATUS OPTIONS:
+
+- Pending
+- Confirmed
+- Processing
+- Packed
+- Shipped
+- Delivered
+- Cancelled
+- Returned
+
+PAYMENT STATUS OPTIONS:
+
+- Unpaid
+- Pending Verification
+- Paid
+- Rejected
+- Refunded
+
+Automatically update stock using safe database transactions.
+
+Prevent overselling and duplicate inventory deductions.
+
+Restore eligible inventory when orders are cancelled.
+
+Display new order notification badges inside the dashboard.
+
+=========================================================
+16. ADMIN WEBSITE CUSTOMIZATION
+=========================================================
+
+Allow the administrator to manage the following settings
+without editing any code:
+
+- Website logo.
+- Website name.
+- Website favicon.
+- Homepage banners.
+- Hero section images.
+- Hero section headings.
+- Hero section buttons.
+- Announcement bar.
+- Featured categories.
+- Featured products.
+- Flash sale banners.
+- Promotional text.
+- WhatsApp number.
+- Mobile number.
+- Business email.
+- Facebook link.
+- Instagram link.
+- TikTok link.
+- Business address.
+- Delivery charges.
+- Free shipping minimum amount.
+- Payment account details.
+- About Us content.
+- Contact Us information.
+- Privacy Policy.
+- Return Policy.
+- Terms and Conditions.
+- Footer information.
+- SEO title.
+- SEO description.
+
+Save all settings permanently in Supabase.
+
+All public website changes must appear without changing
+source code or redeploying the website.
+
+=========================================================
+17. COUPONS AND DISCOUNTS
+=========================================================
+
+Create a fully functional coupon management system.
+
+Admin can:
+
+- Create coupons.
+- Edit coupons.
+- Delete coupons.
+- Activate coupons.
+- Deactivate coupons.
+- Set fixed discounts.
+- Set percentage discounts.
+- Set minimum order amounts.
+- Set expiry dates.
+- Set usage limits.
+- Select eligible products.
+- Select eligible categories.
+- Create flash sales.
+
+Validate all discounts on the server.
+
+Prevent expired coupons and unauthorized discount usage.
+
+=========================================================
+18. CUSTOMER AND REVIEW MANAGEMENT
+=========================================================
+
+Admin must be able to:
+
+- View customers.
+- Search customers.
+- View customer order history.
+- View customer spending.
+- View registered customers.
+- Manage customer enquiries.
+- View customer reviews.
+- Approve reviews.
+- Reject reviews.
+- Remove inappropriate reviews.
+- Reply to reviews.
+
+Do not display customer passwords.
+
+Do not allow administrators to view plaintext passwords.
+
+=========================================================
+19. WHATSAPP INTEGRATION
+=========================================================
+
+Add a floating WhatsApp button on every public page.
+
+The WhatsApp number must be editable from the admin panel.
+
+Implement:
+
+- General WhatsApp enquiry.
+- Product-specific WhatsApp enquiry.
+- Direct WhatsApp ordering.
+- Order confirmation sharing.
+- Admin customer contact button.
+
+Automatically generate a professional WhatsApp message
+containing selected product details.
+
+Use properly encoded WhatsApp links.
+
+Do not require a paid WhatsApp API for ordinary click-to-chat
+functionality.
+
+=========================================================
+20. EMAIL NOTIFICATIONS
+=========================================================
+
+Use Resend through secure Netlify Functions.
+
+When a customer successfully places an order:
+
+1. Save the order in Supabase.
+2. Display the order inside the admin panel.
+3. Send an email notification to the store owner.
+4. Send customer confirmation when an email is provided.
+
+Owner email notification must include:
+
+- Order number.
+- Customer name.
+- Phone number.
+- Delivery address.
+- Ordered products.
+- Quantities.
+- Payment method.
+- Order total.
+
+Create a professional HTML email template.
+
+Read email configuration from private environment variables:
+
+RESEND_API_KEY
+OWNER_EMAIL
+SENDER_EMAIL
+
+Never expose email service secrets in frontend code.
+
+An email delivery failure must not delete or duplicate
+a successfully created order.
+
+Provide email configuration instructions.
+
+=========================================================
+21. SUPABASE DATABASE
+=========================================================
+
+Use a real shared Supabase PostgreSQL database.
+
+Create all required database tables, including:
+
+- profiles
+- admin_roles
+- categories
+- subcategories
+- products
+- product_images
+- product_variants
+- customers
+- addresses
+- orders
+- order_items
+- reviews
+- wishlist
+- coupons
+- coupon_usage
+- banners
+- website_settings
+- payment_settings
+- payment_proofs
+- inventory_transactions
+- flash_sales
+- newsletter_subscribers
+- contact_messages
+- notifications
+- admin_activity_logs
+
+Generate complete ready-to-run SQL files containing:
+
+- Database schema.
+- Tables.
+- Primary keys.
+- Foreign keys.
+- Relationships.
+- Unique constraints.
+- Indexes.
+- Database functions.
+- Inventory transactions.
+- Order creation functions.
+- Automatic timestamps.
+- Row Level Security policies.
+- Storage access policies.
+- Sample data.
+- Administrator role configuration.
+
+SUPABASE STORAGE BUCKETS:
+
+- product-images
+- category-images
+- homepage-banners
+- website-assets
+- payment-proofs
+
+Public product images must be readable by customers.
+
+Only authorized administrators can upload, modify or remove
+product and website images.
+
+Payment proofs must remain private.
+
+=========================================================
+22. SECURITY REQUIREMENTS
+=========================================================
+
+Implement professional backend security.
+
+- Enable Supabase Row Level Security.
+- Protect all administrative operations.
+- Verify admin permissions on the server.
+- Restrict customers to their own private records.
+- Allow public access only to published store content.
+- Secure guest checkout through server-side functions.
+- Never expose private customer information publicly.
+- Use secure authentication sessions.
+- Validate user input.
+- Validate uploaded files.
+- Prevent unauthorized file uploads.
+- Protect against XSS.
+- Protect against CSRF where applicable.
+- Prevent SQL injection.
+- Implement rate limiting.
+- Prevent duplicate orders.
+- Prevent unauthorized admin registration.
+- Prevent customer role escalation.
+- Calculate order totals on the server.
+- Secure order tracking using unguessable access tokens.
+- Keep private keys in server environment variables.
+- Never expose Supabase service role keys.
+- Never expose administrator passwords.
+- Never store plaintext admin passwords.
+- Never commit .env files.
+
+Only the Supabase project URL and appropriate public
+publishable key may be included in frontend configuration.
+
+Create a secure .env.example using placeholders only.
+
+=========================================================
+23. REQUIRED WEBSITE PAGES
+=========================================================
+
+Create all required working public pages:
+
+- index.html
+- shop.html
+- categories.html
+- category.html
+- product.html
+- search.html
+- new-arrivals.html
+- best-sellers.html
+- offers.html
+- cart.html
+- checkout.html
+- order-success.html
+- track-order.html
+- wishlist.html
+- login.html
+- register.html
+- forgot-password.html
+- account.html
+- order-history.html
+- about.html
+- contact.html
+- faq.html
+- privacy-policy.html
+- return-policy.html
+- terms.html
+- 404.html
+
+Create all required working admin pages:
+
+- admin/index.html
+- admin/dashboard.html
+- admin/products.html
+- admin/add-product.html
+- admin/edit-product.html
+- admin/categories.html
+- admin/subcategories.html
+- admin/orders.html
+- admin/order-details.html
+- admin/customers.html
+- admin/inventory.html
+- admin/coupons.html
+- admin/reviews.html
+- admin/banners.html
+- admin/flash-sales.html
+- admin/payments.html
+- admin/delivery.html
+- admin/settings.html
+- admin/reports.html
+- admin/profile.html
+- admin/change-password.html
+- admin/forgot-password.html
+
+All navigation links must work correctly.
+
+=========================================================
+24. PROJECT FOLDER STRUCTURE
+=========================================================
+
+Organize the project professionally:
+
+oriflame-store/
+│
+├── public/
+│   ├── index.html
+│   ├── shop.html
+│   ├── product.html
+│   ├── cart.html
+│   ├── checkout.html
+│   ├── All other required HTML pages
+│   │
+│   ├── admin/
+│   │   ├── index.html
+│   │   ├── dashboard.html
+│   │   ├── products.html
+│   │   ├── orders.html
+│   │   └── All remaining admin pages
+│   │
+│   ├── css/
+│   │   ├── style.css
+│   │   ├── responsive.css
+│   │   ├── animations.css
+│   │   ├── checkout.css
+│   │   └── admin.css
+│   │
+│   ├── js/
+│   │   ├── config.js
+│   │   ├── supabase-client.js
+│   │   ├── main.js
+│   │   ├── products.js
+│   │   ├── search.js
+│   │   ├── cart.js
+│   │   ├── wishlist.js
+│   │   ├── checkout.js
+│   │   ├── auth.js
+│   │   ├── orders.js
+│   │   ├── admin-auth.js
+│   │   ├── admin-dashboard.js
+│   │   ├── admin-products.js
+│   │   ├── admin-orders.js
+│   │   ├── admin-categories.js
+│   │   └── admin-settings.js
+│   │
+│   └── assets/
+│       ├── images/
+│       ├── icons/
+│       ├── banners/
+│       └── fonts/
+│
+├── netlify/
+│   └── functions/
+│       ├── admin-login.js
+│       ├── admin-logout.js
+│       ├── verify-admin.js
+│       ├── create-order.js
+│       ├── send-email.js
+│       ├── track-order.js
+│       ├── validate-coupon.js
+│       └── All other required backend functions
+│
+├── supabase/
+│   ├── schema.sql
+│   ├── policies.sql
+│   ├── functions.sql
+│   ├── storage.sql
+│   └── seed.sql
+│
+├── scripts/
+│   └── create-admin.js
+│
+├── tests/
+├── .env.example
+├── .gitignore
+├── netlify.toml
+├── package.json
+├── README.md
+└── SETUP-GUIDE.md
+
+Generate every actual required file.
+
+Do not create placeholder files for missing functionality.
+
+=========================================================
+25. SEO AND PERFORMANCE
+=========================================================
+
+Implement:
+
+- SEO-friendly page titles.
+- Meta descriptions.
+- Product structured data.
+- Open Graph tags.
+- Social sharing previews.
+- Sitemap.xml.
+- Robots.txt.
+- Image lazy loading.
+- Optimized image sizes.
+- WebP support.
+- Responsive images.
+- Fast loading performance.
+- Accessible form labels.
+- Proper heading structure.
+- Meaningful image alt text.
+- Professional 404 page.
+
+Optimize the website for Pakistani mobile users and
+slower internet connections.
+
+=========================================================
+26. VS CODE COMPATIBILITY
+=========================================================
+
+The entire project must be easy to open in VS Code.
+
+The user should be able to:
+
+1. Download the project as a ZIP.
+2. Extract the ZIP.
+3. Open Visual Studio Code.
+4. Select File > Open Folder.
+5. Select the extracted project folder.
+6. Edit HTML, CSS and JavaScript directly.
+7. Preview the frontend using Live Server.
+8. Run the complete application using Netlify Dev.
+
+Provide simple terminal commands such as:
+
+npm install
+npm run dev
+
+Configure package.json so that these commands actually work.
+
+The npm development command must start Netlify Dev.
+
+Do not require any frontend framework installation.
+
+Do not require complex build configuration.
+
+=========================================================
+27. NETLIFY DEPLOYMENT
+=========================================================
+
+Prepare the complete project for Netlify deployment.
+
+Generate a working netlify.toml file.
+
+Configure:
+
+- Publish directory: public
+- Functions directory: netlify/functions
+- Admin URL routing.
+- API routing.
+- Security headers.
+- Custom 404 page.
+- Environment variables.
+- Backend function dependencies.
+
+Provide complete instructions for deploying through
+GitHub and Netlify or the Netlify CLI.
+
+Ensure backend functions are deployed correctly.
+
+Do not assume that uploading only the public folder
+will deploy the backend.
+
+=========================================================
+28. BEGINNER-FRIENDLY SETUP GUIDE
+=========================================================
+
+The website owner is a beginner.
+
+Generate simple step-by-step setup instructions in
+Roman Urdu and English.
+
+Explain:
+
+- How to download the project ZIP.
+- How to extract the ZIP.
+- How to open the project in VS Code.
+- How to install Node.js.
+- How to install required dependencies.
+- How to create a Supabase project.
+- How to run the provided SQL files.
+- How to configure Supabase Storage.
+- How to find the Supabase project URL.
+- How to configure public and private keys.
+- How to configure environment variables.
+- How to run the automatic admin setup script.
+- How to login to the admin panel.
+- How to change the admin password.
+- How to add products.
+- How to upload product pictures.
+- How to receive and manage orders.
+- How to configure WhatsApp.
+- How to configure email notifications.
+- How to deploy the website on Netlify.
+- How to connect a custom domain.
+- How to troubleshoot common errors.
+
+Minimize manual configuration wherever possible.
+
+Create a simple admin setup command:
+
+npm run setup-admin
+
+This command must securely provision the initial admin
+using private configuration and provide clear success
+or error messages.
+
+=========================================================
+29. COMPLETE FUNCTIONAL TESTING
+=========================================================
+
+Before completing the project, verify:
+
+- Homepage loads correctly.
+- All navigation links work.
+- Mobile navigation works.
+- Product images load.
+- Search works.
+- Category filters work.
+- Product details work.
+- Add to Cart works.
+- Quantity controls work.
+- Remove from Cart works.
+- Buy Now works.
+- Wishlist works.
+- Checkout works.
+- Order submission works.
+- Customer information is saved.
+- Orders appear in the admin dashboard.
+- Admin login works with correct credentials.
+- Invalid admin credentials are rejected.
+- Admin password change works.
+- Admin logout works.
+- Admin session survives page refresh.
+- Unauthorized dashboard access is blocked.
+- Customers cannot access administrator APIs.
+- Product creation works.
+- Product image upload works.
+- Product editing works.
+- Product deletion works.
+- Category management works.
+- Order status updates work.
+- Inventory updates work.
+- Coupons work.
+- Website settings save correctly.
+- WhatsApp buttons work.
+- Database information persists across devices.
+- Email notifications work when configured.
+- Website works on mobile and desktop.
+- Netlify configuration is valid.
+
+Provide automated tests where possible.
+
+Fix discovered errors before final delivery.
+
+Clearly report which tests were actually executed,
+which passed and which require external credentials.
+
+Do not claim that untested functionality has passed.
+
+=========================================================
+30. FINAL MANDATORY INSTRUCTIONS
+=========================================================
+
+I need a complete working application.
+
+DO NOT:
+
+- Generate only a website design.
+- Generate only a frontend.
+- Create a fake admin login.
+- Create a fake admin dashboard.
+- Create a fake database.
+- Use dummy authentication.
+- Use localStorage as the main database.
+- Hardcode administrator passwords.
+- Expose secret API keys.
+- Leave buttons without functionality.
+- Leave broken navigation links.
+- Leave incomplete JavaScript functions.
+- Leave TODO comments instead of implementation.
+- Skip admin authentication.
+- Skip product image uploads.
+- Skip customer order management.
+- Skip Supabase integration.
+- Skip backend security.
+- Skip Netlify deployment configuration.
+- Generate React or TypeScript files.
+
+Every important feature must be implemented.
+
+Every administrative feature must be connected to the
+real database.
+
+Every customer order must be stored permanently in
+Supabase.
+
+Every product added by the administrator must become
+available to customers across all devices when published.
+
+The administrator must be able to manage the complete
+store without changing source code.
+
+If external credentials are unavailable, generate the
+complete integration code and clearly document the
+remaining configuration.
+
+If the application is too large to generate in one response,
+build it in multiple stages inside the same project.
+
+Do not replace completed functionality with simplified
+demo versions during later stages.
+
+Continue implementing until all project files and
+required functionality are complete.
+
+At the end, provide:
+
+1. Complete working website source code.
+2. Fully implemented admin panel.
+3. Supabase database SQL files.
+4. Secure administrator provisioning script.
+5. Netlify deployment configuration.
+6. Environment variable example file.
+7. Beginner-friendly setup guide in Roman Urdu.
+8. Testing report.
+9. Complete downloadable ZIP project if supported.
+
+Start building the complete ORIFLAME e-commerce website now.
+
+Do not just explain how to build it.
+
+Generate the actual application files.

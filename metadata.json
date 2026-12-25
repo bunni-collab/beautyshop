@@ -1,0 +1,6 @@
+{
+  "name": "ORIFLAME — Beauty by Sweden | Pakistan",
+  "description": "Independent ORIFLAME luxury skincare, makeup, fragrance, and personal care storefront for Pakistan with Cash on Delivery, Easypaisa, JazzCash, and complete store administration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
